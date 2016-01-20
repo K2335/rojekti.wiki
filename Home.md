@@ -6,4 +6,4 @@
 [tästä toiselle sivulle](tokasivu)<br>
 | eka | toka | kolmas |
 |:--:|:--:|:--:|
-|a |b |c |
+| a | b | c |
