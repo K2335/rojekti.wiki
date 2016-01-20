@@ -6,6 +6,7 @@ tv:NarsuMan
 
 
 https://www.lucidchart.com/publicSegments/view/74f8bdfa-fd92-4ee1-8517-9ae5d8f21f83/image.png
+<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/6f943587-f039-4404-b004-e0eeb6efce4a" id="WD~Ma2EBdx6p"></iframe></div>
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
 
 Dokumentin versionumero X.Y
