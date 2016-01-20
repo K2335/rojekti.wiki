@@ -5,7 +5,7 @@ Tämä dokumentti on "elävä"-dokumentti, joka päivittyy jatkuvasti. Se on kar
 tv:NarsuMan
 
 
-![](https://www.lucidchart.com/publicSegments/view/74f8bdfa-fd92-4ee1-8517-9ae5d8f21f83/image.png)
+
 
 
 ## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
@@ -70,6 +70,7 @@ Sisällysluettelo ?
 * [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
 * Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
 
+![](https://www.lucidchart.com/publicSegments/view/74f8bdfa-fd92-4ee1-8517-9ae5d8f21f83/image.png)
 Sidosryhmät (esimerkkejä)
 
 * [Linkki sidosryhmän omaan sivuun]()
